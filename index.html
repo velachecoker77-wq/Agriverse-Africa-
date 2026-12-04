@@ -3,62 +3,78 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agriverse - Powered by CropCore | Canaan Farm Limited</title>
+<title>Agriverse V5 - Powered by CropCore | Canaan Farm Limited</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
-body{background:#f0f5f0;padding:10px;color:#111}
-.top{background:#000;color:#fff;text-align:center;padding:9px;font-size:12px;letter-spacing:1px}
-.hero{background:#0B3D2E;color:#fff;padding:26px 18px;border-radius:16px;text-align:center}
-.hero h1{font-size:34px;line-height:1.05}
-.hero p{margin:12px 0;opacity:.92;line-height:1.5}
-.badge{display:inline-block;background:#FFD700;color:#000;padding:7px 13px;border-radius:20px;font-weight:900;font-size:13px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Arial,sans-serif}
+body{background:#EEF3EE;padding:10px;color:#111}
+.top{background:#000;color:#FFD700;text-align:center;padding:10px;font-size:11px;letter-spacing:2px;font-weight:900}
+.hero{background:linear-gradient(135deg,#0B3D2E 0%,#0E6B4A 55%,#0B3D2E 100%);color:#fff;padding:30px 18px 24px;border-radius:20px;text-align:center;box-shadow:0 10px 30px rgba(11,61,46,.25)}
+.hero h1{font-size:38px;line-height:1.02;letter-spacing:-1px}
+.hero h1 span{color:#FFD700}
+.badge{display:inline-block;background:#FFD700;color:#000;padding:7px 14px;border-radius:20px;font-weight:900;font-size:12px;letter-spacing:.5px}
+.hero p{margin:14px 0;opacity:.95;line-height:1.6;font-size:15px}
+.mission{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:14px;border-radius:14px;text-align:left;line-height:1.6;font-size:13.5px}
+.mission b{color:#FFD700}
 .stats{display:flex;gap:8px;margin:12px 0}
-.stat{flex:1;background:#fff;padding:12px;border-radius:12px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.stat b{font-size:20px;display:block}
+.stat{flex:1;background:#fff;padding:13px 6px;border-radius:14px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.07);border-top:3px solid #0B3D2E}
+.stat b{font-size:19px;display:block}
+.stat span{font-size:11px;color:#666}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.card{background:#fff;padding:16px;border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.card h3{margin-bottom:5px}
-.card p{font-size:13px;color:#444;margin-bottom:10px}
-button{background:#0B3D2E;color:#fff;border:0;padding:13px;border-radius:10px;width:100%;font-weight:900;cursor:pointer;font-size:15px}
+.card{background:#fff;padding:18px;border-radius:16px;box-shadow:0 2px 10px rgba(0,0,0,.07);border:1px solid #E6EFE6}
+.card h3{margin-bottom:5px;font-size:16px}
+.card p{font-size:13px;color:#444;margin-bottom:11px;line-height:1.5}
+.card .tag{font-size:11px;background:#E8F5E9;color:#0B3D2E;padding:4px 8px;border-radius:20px;font-weight:800;display:inline-block;margin-bottom:8px}
+button{background:#0B3D2E;color:#fff;border:0;padding:13px;border-radius:11px;width:100%;font-weight:900;cursor:pointer;font-size:15px}
 .btn-gold{background:#FFD700;color:#000}
-.section{display:none;background:#fff;padding:18px;border-radius:14px;margin-top:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.section{display:none;background:#fff;padding:20px;border-radius:16px;margin-top:12px;box-shadow:0 2px 10px rgba(0,0,0,.07)}
 .section.active{display:block}
-label{display:block;margin:12px 0 4px;font-weight:800}
-input,select{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px;font-size:16px}
-.result{background:#e8f5e9;padding:14px;border-radius:10px;margin-top:14px;font-weight:700;line-height:1.6}
-.pitch{background:#FFF8E1;padding:16px;border-radius:14px;margin-top:12px;line-height:1.6}
+label{display:block;margin:13px 0 5px;font-weight:800;font-size:14px}
+input,select{width:100%;padding:13px;border:1px solid #ccc;border-radius:11px;font-size:16px;background:#FAFAFA}
+.result{background:#E8F5E9;padding:14px;border-radius:11px;margin-top:14px;font-weight:700;line-height:1.6;border-left:4px solid #0B3D2E}
+.pitch{background:#FFF8E1;padding:18px;border-radius:16px;margin-top:12px;line-height:1.65;border:1px solid #FFE9A8}
 .small{font-size:13px;color:#555;margin-top:8px;line-height:1.6}
-.lang{display:flex;gap:6px;margin:10px 0;flex-wrap:wrap;justify-content:center}
-.lang span{background:#fff;color:#0B3D2E;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:800}
-a.wa{display:block;background:#25D366;color:#fff;text-align:center;padding:13px;border-radius:10px;font-weight:900;text-decoration:none;margin-top:10px}
-.deep{background:#0B3D2E;color:#fff;padding:18px;border-radius:14px;margin-top:12px;line-height:1.7}
-.deep h2{color:#FFD700}
+.lang{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap;justify-content:center}
+.lang span{background:#fff;color:#0B3D2E;padding:6px 11px;border-radius:20px;font-size:12px;font-weight:800;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+a.wa{display:block;background:#25D366;color:#fff;text-align:center;padding:13px;border-radius:11px;font-weight:900;text-decoration:none;margin-top:10px}
+.deep{background:#0B3D2E;color:#fff;padding:20px;border-radius:16px;margin-top:12px;line-height:1.7}
+.deep h2{color:#FFD700;margin-bottom:8px}
+.deep b{color:#FFD700}
+.innov{background:#fff;padding:18px;border-radius:16px;margin-top:12px;box-shadow:0 2px 10px rgba(0,0,0,.07)}
+.innov h2{margin-bottom:8px}
+.pill{display:inline-block;background:#0B3D2E;color:#fff;padding:5px 10px;border-radius:20px;font-size:11px;font-weight:800;margin:3px 2px}
 </style>
 </head>
 <body>
-<div class="top">CANAAN FARM LIMITED • CANAAN CLOUD • SHERBRO DATA CITY</div>
+<div class="top">CANAAN FARM LIMITED • CANAAN CLOUD • SHERBRO DATA CITY • V5</div>
 
 <div class="hero">
-<div class="badge">POWERED BY CropCore • AI CROP TECHNOLOGY</div>
-<h1>🌾 Agriverse<br>Every Farm Online</h1>
-<p>Plan My Farm + CropCore + Marketplace + Drone Spraying<br>Built for Africa. Works Offline. Farmer Owns Data.<br><b>We Are Building The Operating System + Nervous System of Africa's Economy</b></p>
+<div class="badge">V5 • POWERED BY CropCore • AI CROP TECHNOLOGY</div>
+<h1>🌾 Agriverse<br><span>Every Farm Online</span></h1>
+<p>Plan My Farm + CropCore + Marketplace + Drone Spraying<br>Built for Africa. Works Offline. Farmer Owns Data.</p>
+<div class="mission"><b>MISSION:</b> To give every African farmer access to AI diagnosis, fair markets, and modern tools - so farming becomes profitable, dignified, and data-owned by the farmer.<br><br><b>VISION:</b> A connected Africa where every farm is online, every farmer is empowered, and agriculture powers the whole economy.</div>
 <div class="lang"><span>English</span><span>Krio</span><span>Mende</span><span>Temne</span><span>Sherbro</span></div>
 <button class="btn-gold" onclick="show('plan')">START MY FARM PLAN →</button>
 <a class="wa" href="https://wa.me/23288026188?text=Hello%20Agriverse%20-%20I%20want%20to%20start%20my%20farm%20plan">💬 WhatsApp Business: 0023288026188</a>
 </div>
 
 <div class="stats">
-<div class="stat"><b>12</b>Farms</div>
-<div class="stat"><b>48</b>Crops</div>
-<div class="stat"><b>Le 2.4M</b>Sales</div>
-<div class="stat"><b>1000</b>Target Farmers</div>
+<div class="stat"><b>12</b><span>Farms</span></div>
+<div class="stat"><b>48</b><span>Crops</span></div>
+<div class="stat"><b>Le 2.4M</b><span>Sales</span></div>
+<div class="stat"><b>1000</b><span>Target Farmers</span></div>
+</div>
+
+<div class="innov">
+<h2>✨ Why Agriverse Is Different</h2>
+<span class="pill">Offline First</span><span class="pill">5 Languages</span><span class="pill">Farmer-Owned Data</span><span class="pill">Sovereign Compute</span><span class="pill">AI + Drone</span>
+<p class="small">Not another app. An operating system for African agriculture. Eye + Ear + Brain. Glasses see, Acoustic Box hears, CropCore diagnoses. Sherbro Loop keeps data in Africa.</p>
 </div>
 
 <div class="grid">
-<div class="card"><h3>📅 Plan My Farm</h3><p>CropCore Planting Calendar - Real Dates</p><button onclick="show('plan')">Open Plan →</button></div>
-<div class="card"><h3>🧠 CropCore</h3><p>Farm Doctor - Snap Photo = $1 - Diagnose</p><button onclick="show('cropcore')">Open CropCore →</button></div>
-<div class="card"><h3>🛒 Marketplace</h3><p>80% to Farmer. Orange Money.</p><button onclick="show('market')">Open Market →</button></div>
-<div class="card"><h3>🚁 Drone Spraying</h3><p>Call Us To Your Farm - We Spray</p><button onclick="show('drone')">Book Drone →</button></div>
+<div class="card"><span class="tag">CALENDAR • CropCore</span><h3>📅 Plan My Farm</h3><p>CropCore Planting Calendar - Real Dates, Real Harvest.</p><button onclick="show('plan')">Open Plan →</button></div>
+<div class="card"><span class="tag">AI DOCTOR • $1 PHOTO</span><h3>🧠 CropCore</h3><p>Farm Doctor - Snap Photo = $1 - Diagnose in Your Language.</p><button onclick="show('cropcore')">Open CropCore →</button></div>
+<div class="card"><span class="tag">80% TO FARMER</span><h3>🛒 Marketplace</h3><p>Direct to Buyer. Orange Money. No Middleman.</p><button onclick="show('market')">Open Market →</button></div>
+<div class="card"><span class="tag">ON-DEMAND</span><h3>🚁 Drone Spraying</h3><p>Call Us To Your Farm - We Spray. First Flight = Wonderful.</p><button onclick="show('drone')">Book Drone →</button></div>
 </div>
 
 <div class="deep">
@@ -137,11 +153,11 @@ a.wa{display:block;background:#25D366;color:#fff;text-align:center;padding:13px;
 <p><b>Impact:</b> Triple E - Economic, Equity, Environmental. 1000 farmers, 2000 hectares, 5000 jobs.</p>
 <p><b>Ask:</b> $250k • Deadline 29 May 2026 • 1000 Farmers</p>
 <p><b>Team Coming On Board:</b> True (America), Innocent (England), Mr Abubakar Bangora (Sierra Leone - Drone + Data). $5k from the three of them, we launch.</p>
-<p><b>Vision:</b> If farming works, all industries work. In lightning pace. Build it in Sierra Leone, replicate whole of Africa.</p>
+<p><b>Vision:</b> A connected Africa where every farm is online, every farmer is empowered, and agriculture powers the whole economy. Built in Sierra Leone, replicated across Africa.</p>
 <a class="wa" href="https://wa.me/23288026188?text=I%20want%20to%20invest%20in%20Agriverse%20-%20CropCore%20-%20%24250k%20IFAD">💬 Invest Now on WhatsApp → 0023288026188</a>
 </div>
 
-<p class="small" style="text-align:center;padding:14px">© Canaan Farm Limited • Agriverse • CropCore • AgriStack • Sherbro Data City<br>WhatsApp Business: 0023288026188 • Data Never Leaves Africa. Farmer Owns Data.</p>
+<p class="small" style="text-align:center;padding:16px;line-height:1.8">© Canaan Farm Limited • Agriverse • Powered by CropCore<br>Sherbro Data City • Sierra Leone • Africa<br>WhatsApp Business: 0023288026188 • Farmer Owns Data. Data Never Leaves Africa.</p>
 
 <script>
 var WA="23288026188";
