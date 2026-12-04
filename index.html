@@ -3,96 +3,187 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agriverse Africa - Smart Farming</title>
+<title>Agriverse - Powered by CropCore | Canaan Farm Limited</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f0fdf4;color:#1a2e1a}
-.top{background:#166534;color:white;padding:18px 15px;text-align:center}
-.top h1{margin:0;font-size:28px}
-.top p{margin:5px 0 0;opacity:.9}
-.hero{background:linear-gradient(135deg,#166534,#22c55e);color:white;padding:25px 15px;text-align:center}
-.hero h2{font-size:26px;margin:0 0 8px}
-.hero p{margin:0 0 18px;opacity:.95}
-.btn{display:inline-block;background:#f97316;color:white;padding:14px 26px;border-radius:12px;font-weight:bold;text-decoration:none;font-size:17px}
-.btn2{display:inline-block;background:white;color:#166534;padding:12px 20px;border-radius:12px;font-weight:bold;text-decoration:none;margin-left:8px}
-.wrap{padding:15px}
-.stats{display:flex;gap:10px;margin:15px 0}
-.stat{flex:1;background:white;border-radius:14px;padding:14px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-.stat b{font-size:22px;color:#166534;display:block}
-.stat span{font-size:13px;color:#666}
-.card{background:white;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 12px rgba(0,0,0,.08);border-left:6px solid #f97316}
-.card.green{border-left-color:#22c55e}
-.card.blue{border-left-color:#3b82f6}
-.card h3{margin:0 0 6px;color:#166534}
-.card p{margin:0 0 12px;color:#555;font-size:14px;line-height:1.5}
-.link{color:#ea580c;font-weight:bold;text-decoration:none}
-.plan{background:#fff7ed;border:2px dashed #f97316;border-radius:16px;padding:18px;margin:15px 0}
-.plan h3{margin:0 0 10px;color:#9a3412}
-input,select{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:6px 0;font-size:15px}
-.plan button{width:100%;background:#16a34a;color:white;border:none;padding:14px;border-radius:10px;font-size:16px;font-weight:bold}
-.footer{text-align:center;padding:20px;color:#888;font-size:13px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#f0f5f0;padding:10px;color:#111}
+.top{background:#000;color:#fff;text-align:center;padding:9px;font-size:12px;letter-spacing:1px}
+.hero{background:#0B3D2E;color:#fff;padding:26px 18px;border-radius:16px;text-align:center}
+.hero h1{font-size:34px;line-height:1.05}
+.hero p{margin:12px 0;opacity:.92;line-height:1.5}
+.badge{display:inline-block;background:#FFD700;color:#000;padding:7px 13px;border-radius:20px;font-weight:900;font-size:13px}
+.stats{display:flex;gap:8px;margin:12px 0}
+.stat{flex:1;background:#fff;padding:12px;border-radius:12px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.stat b{font-size:20px;display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#fff;padding:16px;border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card h3{margin-bottom:5px}
+.card p{font-size:13px;color:#444;margin-bottom:10px}
+button{background:#0B3D2E;color:#fff;border:0;padding:13px;border-radius:10px;width:100%;font-weight:900;cursor:pointer;font-size:15px}
+.btn-gold{background:#FFD700;color:#000}
+.btn-wa{background:#25D366;color:#fff}
+.section{display:none;background:#fff;padding:18px;border-radius:14px;margin-top:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.section.active{display:block}
+label{display:block;margin:12px 0 4px;font-weight:800}
+input,select{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px;font-size:16px}
+.result{background:#e8f5e9;padding:14px;border-radius:10px;margin-top:14px;font-weight:700;line-height:1.6}
+.pitch{background:#FFF8E1;padding:16px;border-radius:14px;margin-top:12px;line-height:1.6}
+.small{font-size:13px;color:#555;margin-top:8px;line-height:1.6}
+.lang{display:flex;gap:6px;margin:10px 0;flex-wrap:wrap;justify-content:center}
+.lang span{background:#fff;color:#0B3D2E;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:800}
+a.wa{display:block;background:#25D366;color:#fff;text-align:center;padding:13px;border-radius:10px;font-weight:900;text-decoration:none;margin-top:10px}
+.deep{background:#0B3D2E;color:#fff;padding:18px;border-radius:14px;margin-top:12px;line-height:1.7}
+.deep h2{color:#FFD700}
 </style>
 </head>
 <body>
-
-<div class="top">
-<h1>🌍 Agriverse Africa</h1>
-<p>Smart farming for Africa</p>
-</div>
+<div class="top">CANAAN FARM LIMITED • CANAAN CLOUD • SHERBRO DATA CITY</div>
 
 <div class="hero">
-<h2>Grow More. Earn More.</h2>
-<p>Plan your farm, check crop health, sell in marketplace.</p>
-<a class="btn" href="#plan">🌱 Plan My Farm</a>
-<a class="btn2" href="dashboard.html">Dashboard →</a>
+<div class="badge">POWERED BY CropCore • AI CROP TECHNOLOGY</div>
+<h1>🌾 Agriverse<br>Every Farm Online</h1>
+<p>Plan My Farm + Crop Call + Marketplace + Drone Spraying<br>Built for Africa. Works Offline. Farmer Owns Data.<br><b>We Are Building The Operating System + Nervous System of Africa's Economy</b></p>
+<div class="lang"><span>English</span><span>Krio</span><span>Mende</span><span>Temne</span><span>Sherbro</span></div>
+<button class="btn-gold" onclick="show('plan')">START MY FARM PLAN →</button>
+<a class="wa" href="https://wa.me/23288026188?text=Hello%20Agriverse%20-%20I%20want%20to%20start%20my%20farm%20plan">💬 WhatsApp Business: 0023288026188</a>
 </div>
 
-<div class="wrap">
 <div class="stats">
-<div class="stat"><b>12</b><span>Active Farms</span></div>
-<div class="stat"><b>48</b><span>Crops Tracked</span></div>
-<div class="stat"><b>Le 2.4M</b><span>Revenue</span></div>
+<div class="stat"><b>12</b>Farms</div>
+<div class="stat"><b>48</b>Crops</div>
+<div class="stat"><b>Le 2.4M</b>Sales</div>
+<div class="stat"><b>1000</b>Target Farmers</div>
 </div>
 
-<div class="card green">
-<h3>🌱 Plan My Farm</h3>
-<p>Planting calendar, farm planning and smart tips for your crops.</p>
-<a class="link" href="#plan">Start Planning →</a>
+<div class="grid">
+<div class="card"><h3>📅 Plan My Farm</h3><p>CropCore Planting Calendar - Real Dates</p><button onclick="show('plan')">Open Plan →</button></div>
+<div class="card"><h3>📞 Crop Call</h3><p>Farm Doctor - Snap Photo = $1 - Diagnose</p><button onclick="show('call')">Open Crop Call →</button></div>
+<div class="card"><h3>🛒 Marketplace</h3><p>80% to Farmer. Orange Money.</p><button onclick="show('market')">Open Market →</button></div>
+<div class="card"><h3>🚁 Drone Spraying</h3><p>Call Us To Your Farm - We Spray</p><button onclick="show('drone')">Book Drone →</button></div>
 </div>
 
-<div class="card">
-<h3>🌾 Crop Care</h3>
-<p>Check crop health, diseases and get treatment advice.</p>
-<a class="link" href="cropcare.html">Check Crops →</a>
+<!-- AGRISTACK INSIDE AGRIVERSE -->
+<div class="deep">
+<h2>🧱 AgriStack - Inside Agriverse</h2>
+<p><b>1. CropCore:</b> Brain - Eye + Ear + Brain. Glasses see, Acoustic Box hears, CropCore diagnoses.</p>
+<p><b>2. Farm Doctor:</b> Farmer takes photo, sends to WhatsApp. CropCore diagnoses. $1 per photo.</p>
+<p><b>3. Sherbro Loop:</b> Farm → Vault → Compute → Back to Farmer. Data never leaves Africa.</p>
+<p><b>4. Treat & Earn:</b> Every 20 photos = 1 share. Farmer owns data.</p>
+<p><b>5. Drone:</b> One drone changes the game. First flight = wonderful. Spraying service on demand.</p>
+<p><b>Replicate:</b> Build it right in Sierra Leone, replicate whole of Africa.</p>
 </div>
 
-<div class="card blue">
-<h3>🛒 Marketplace</h3>
-<p>Buy and sell crops. See prices for Cassava, Rice, Pepper.</p>
-<a class="link" href="marketplace.html">Visit Market →</a>
-</div>
-
-<div class="card green">
-<h3>📊 Dashboard</h3>
-<p>See all your farms: Hill Station, Goderich, Waterloo and more.</p>
-<a class="link" href="dashboard.html">Open Dashboard →</a>
-</div>
-
-<div class="plan" id="plan">
-<h3>🌱 Plan My Farm - Planting Calendar</h3>
-<p style="font-size:14px;color:#555">No more 404! This opens right here on the same page.</p>
+<!-- PLAN -->
+<div id="plan" class="section active">
+<h2>📅 Plan My Farm - CropCore Calendar</h2>
 <label>What do you want to plant?</label>
-<select><option>Cassava</option><option>Rice</option><option>Groundnut</option><option>Pepper</option><option>Maize</option></select>
+<select id="crop"><option>Cassava</option><option>Pepper</option><option>Cucumber</option><option>Bitter Ball</option><option>Garden Egg</option></select>
 <label>Farm Location</label>
-<input placeholder="e.g. Waterloo, Freetown">
-<label>Planting Date</label>
-<input type="date">
-<button onclick="alert('Great! Your planting plan is saved. Plant Cassava now - rainy season is best. Water every 3 days.')">✅ Create My Plan</button>
+<input id="location" placeholder="e.g. Kossoh Town, Waterloo, Tombo, Moyamba, Bo">
+<label>Planting Date - REAL CALENDAR - Tap to pick</label>
+<input id="plantDate" type="date">
+<button onclick="createPlan()">Create My Plan →</button>
+<div id="planResult" class="result" style="display:none"></div>
+<a class="wa" id="waPlan" href="https://wa.me/23288026188" target="_blank" style="display:none">💬 Send This Plan to WhatsApp: 0023288026188</a>
+<p class="small"><b>CropCore:</b> Pepper 5g = NLe 58 • Garden Egg 5g = NLe 45 • Bitter Ball 5g = NLe 45-58 • Cucumber 10-20g = NLe 50-80 - Seed info only, no selling price.</p>
 </div>
 
+<!-- CROP CALL -->
+<div id="call" class="section">
+<h2>📞 Crop Call - Farm Doctor by CropCore</h2>
+<p><b>Farmer takes photo, sends it. CropCore diagnoses.</b><br>Photo = $1. Back system. No other figure.<br>Works offline. In your language.</p>
+<label>Your Crop / Animal</label>
+<select id="callCrop"><option>Pepper</option><option>Cucumber</option><option>Bitter Ball</option><option>Garden Egg</option><option>Cassava</option><option>Chicken</option><option>Goat</option></select>
+<label>What is the problem?</label>
+<input id="problem" placeholder="e.g. Leaves yellow, Chicken droppings white">
+<label>Your Language</label>
+<select id="lang"><option>Krio</option><option>English</option><option>Mende</option><option>Temne</option><option>Sherbro</option></select>
+<button onclick="bookCall()">Book Crop Call - $1 Photo →</button>
+<div id="callResult" class="result" style="display:none"></div>
+<a class="wa" id="waCall" href="https://wa.me/23288026188" target="_blank" style="display:none">💬 Send Photo to Farm Doctor on WhatsApp: 0023288026188</a>
+<p class="small">WhatsApp Business: 0023288026188 • Farmer owns data. Data never leaves Africa.</p>
 </div>
 
-<div class="footer">Made for farmers in Sierra Leone 🇸🇱 and across Africa<br>Agriverse Africa © 2026</div>
+<!-- MARKET -->
+<div id="market" class="section">
+<h2>🛒 Marketplace - 80% to Farmer - Powered by CropCore</h2>
+<div class="card" style="margin-bottom:10px"><b>Pepper - Kossoh Town</b><br><a class="wa" href="https://wa.me/23288026188?text=I%20want%20to%20buy%20Pepper%20-%20Kossoh%20Town">💬 Buy Pepper on WhatsApp</a></div>
+<div class="card" style="margin-bottom:10px"><b>Cucumber - Waterloo</b><br><a class="wa" href="https://wa.me/23288026188?text=I%20want%20to%20buy%20Cucumber%20-%20Waterloo">💬 Buy Cucumber on WhatsApp</a></div>
+<div class="card" style="margin-bottom:10px"><b>Garden Egg - Tombo</b><br><a class="wa" href="https://wa.me/23288026188?text=I%20want%20to%20buy%20Garden%20Egg%20-%20Tombo">💬 Buy Garden Egg on WhatsApp</a></div>
+<div class="card"><b>Bitter Ball - Moyamba</b><br><a class="wa" href="https://wa.me/23288026188?text=I%20want%20to%20buy%20Bitter%20Ball%20-%20Moyamba">💬 Buy Bitter Ball on WhatsApp</a></div>
+</div>
 
+<!-- DRONE -->
+<div id="drone" class="section">
+<h2>🚁 Drone Spraying - Call Us To Your Farm</h2>
+<p>One drone will change the game. First flight = wonderful.<br>Farmers will call us to their farm to come and spray. They will pay us. Price to be fixed by you.</p>
+<label>Farm Location for Spraying</label>
+<input id="droneLoc" placeholder="e.g. Your farm location">
+<label>Farm Size / Crop</label>
+<input id="droneCrop" placeholder="e.g. 2 acres Pepper">
+<button onclick="bookDrone()">Book Drone Spraying →</button>
+<div id="droneResult" class="result" style="display:none"></div>
+<a class="wa" id="waDrone" href="https://wa.me/23288026188" target="_blank" style="display:none">💬 Book Drone on WhatsApp: 0023288026188</a>
+<p class="small">Pilot: Mr Abubakar Bangora - Drone Pilot, Data Expert. He said: Very Impressive. Really Impressive. He knows data. He started Combo Collect talk with you in 2020.</p>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dash" class="section">
+<h2>📊 Dashboard - Agriverse Live by CropCore</h2>
+<p><b>12 Farms Online • 48 Crops • 847 QR Scans</b></p>
+<p><b>Le 2.4M Sales • Loss 3.2% • 1000 Farmers Target</b></p>
+<p><b>Sherbro Loop:</b> Farm → Vault → Compute → Back to Farmer</p>
+<a class="wa" href="https://wa.me/23288026188?text=I%20am%20an%20investor%20-%20Show%20me%20Agriverse%20Dashboard">💬 Investor? WhatsApp Us: 0023288026188</a>
+</div>
+
+<div class="pitch">
+<h2>🚀 For Investors - IFAD Pitch - CropCore</h2>
+<p><b>Problem:</b> 50% income goes to food. 30% livestock mortality. No vet in village.</p>
+<p><b>Solution:</b> Farm Doctor by CropCore - Snap photo, Diagnose, Treat. Offline. In your language. Photo = $1.</p>
+<p><b>Moat:</b> Offline + 5 Languages + Farmer-Owned Data + Sovereign Compute + Drone. No one can copy.</p>
+<p><b>Impact:</b> Triple E - Economic, Equity, Environmental. 1000 farmers, 2000 hectares, 5000 jobs.</p>
+<p><b>Ask:</b> $250k • Deadline 29 May 2026 • 1000 Farmers</p>
+<p><b>Team Coming On Board:</b> True (America), Innocent (England), Mr Abubakar Bangora (Sierra Leone - Drone + Data). If they bring $5k from the three of them, we launch.</p>
+<p><b>Vision:</b> If farming works, all industries work. In lightning pace. Build it in Sierra Leone, replicate whole of Africa.</p>
+<a class="wa" href="https://wa.me/23288026188?text=I%20want%20to%20invest%20in%20Agriverse%20-%20CropCore%20-%20%24250k%20IFAD">💬 Invest Now on WhatsApp → 0023288026188</a>
+</div>
+
+<p class="small" style="text-align:center;padding:14px">© Canaan Farm Limited • Agriverse • CropCore • AgriStack • Sherbro Data City<br>WhatsApp Business: 0023288026188 • Data Never Leaves Africa. Farmer Owns Data.</p>
+
+<script>
+var WA="23288026188";
+function show(id){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo({top:document.getElementById(id).offsetTop-10,behavior:'smooth'});
+}
+function createPlan(){
+var crop=document.getElementById('crop').value;
+var loc=document.getElementById('location').value||'Your Farm';
+var d=document.getElementById('plantDate').value;
+if(!d){alert('Please pick Planting Date from calendar');return;}
+var days={Cassava:300,Pepper:75,Cucumber:50,'Bitter Ball':80,'Garden Egg':70}[crop];
+var plant=new Date(d); var harvest=new Date(plant); harvest.setDate(plant.getDate()+days);
+var r=document.getElementById('planResult'); r.style.display='block';
+r.innerHTML='✅ PLAN CREATED BY CropCore<br>Crop: '+crop+'<br>Location: '+loc+'<br>Plant: '+plant.toDateString()+'<br>Harvest: '+harvest.toDateString()+' ('+days+' days)';
+var msg='Hello Agriverse - My Farm Plan by CropCore: '+crop+' | Location: '+loc+' | Plant: '+plant.toDateString()+' | Harvest: '+harvest.toDateString();
+var wa=document.getElementById('waPlan'); wa.style.display='block'; wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+}
+function bookCall(){
+var c=document.getElementById('callCrop').value; var p=document.getElementById('problem').value||'General check'; var l=document.getElementById('lang').value;
+var r=document.getElementById('callResult'); r.style.display='block';
+r.innerHTML='✅ CROP CALL BOOKED BY CropCore<br>Crop/Animal: '+c+'<br>Problem: '+p+'<br>Language: '+l+'<br>Photo = $1. Farm Doctor will call you in 24 hours.';
+var msg='Hello Farm Doctor - Crop Call by CropCore: '+c+' | Problem: '+p+' | Language: '+l+' | Photo $1';
+var wa=document.getElementById('waCall'); wa.style.display='block'; wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+}
+function bookDrone(){
+var loc=document.getElementById('droneLoc').value||'Your Farm'; var cr=document.getElementById('droneCrop').value||'Farm';
+var r=document.getElementById('droneResult'); r.style.display='block';
+r.innerHTML='✅ DRONE BOOKING RECEIVED<br>Location: '+loc+'<br>Crop: '+cr+'<br>We will call you to confirm spraying. Price to be fixed.';
+var msg='Hello Agriverse - Drone Spraying: Location: '+loc+' | Crop: '+cr;
+var wa=document.getElementById('waDrone'); wa.style.display='block'; wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+}
+document.getElementById('plantDate').valueAsDate=new Date();
+</script>
 </body>
 </html>
